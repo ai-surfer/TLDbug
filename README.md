@@ -1,12 +1,12 @@
 # TLDbug Open Data
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt.md) · [日本語](README.ja.md) · [Deutsch](README.de.md)
 
 Weekly JSON snapshots of domain registration pricing data from [tldbug.com](https://tldbug.com), free for developers to use.
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) [![Updated weekly](https://img.shields.io/badge/updated-weekly_Tue_14:00_UTC%2B8-brightgreen)](#update-schedule)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![Updated weekly](https://img.shields.io/badge/updated-weekly_Tue_14:00_UTC%2B8-brightgreen)
 
-- **Last updated:** 2026-12-15 17:01 +08:00 / 2026-12-15T09:01:13.694Z
+- **Last updated:** 2026-12-15 17:11 +08:00 / 2026-12-15T09:11:09.342Z
 - **Data release:** `78` (generation 71, published 2026-12-14 12:43:46.586)
 - **Coverage:** 3,381 TLDs · 110 registrars · 22 promotions
 - **Prices in:** USD
@@ -65,8 +65,8 @@ print(promos[0]['title'])
 | Field | Meaning |
 | --- | --- |
 | `suffix` | TLD, punycode ASCII form |
-| `registrarName` / `registrarId` | Cheapest registrar for this suffix |
-| `registration` / `renewal` / `transfer` | Year-1 price per operation, USD, string decimals (`null` = unknown) |
+| `registrarName / registrarId` | Cheapest registrar for this suffix |
+| `registration / renewal / transfer` | Year-1 price per operation, USD, string decimals (`null` = unknown) |
 | `total` | Multi-year ownership total (matches site default term) |
 | `originalCurrency` | Currency the registrar actually lists |
 | `validUntil` | Quote validity date |

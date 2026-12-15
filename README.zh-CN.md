@@ -1,12 +1,12 @@
 # TLDbug 域名价格公开数据
 
-[English](README.md) · **简体中文**
+[English](README.md) · **简体中文** · [Español](README.es.md) · [Português](README.pt.md) · [日本語](README.ja.md) · [Deutsch](README.de.md)
 
 [tldbug.com](https://tldbug.com) 每周更新的域名注册价格 JSON 数据快照，供开发者自由使用。
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) [![更新频率](https://img.shields.io/badge/更新-每周二_14:00_北京时间-brightgreen)](#更新时间)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![更新频率](https://img.shields.io/badge/更新-每周二_14:00_北京时间-brightgreen)
 
-- **最后更新：** 2026-12-15 17:01 +08:00 / 2026-12-15T09:01:13.694Z
+- **最后更新：** 2026-12-15 17:11 +08:00 / 2026-12-15T09:11:09.342Z
 - **数据版本：** `78`（generation 71，发布于 2026-12-14 12:43:46.586）
 - **覆盖：** 3,381 个后缀 · 110 家注册商 · 22 个促销
 - **计价币种：** USD
@@ -65,8 +65,8 @@ print(promos[0]['title'])
 | 字段 | 含义 |
 | --- | --- |
 | `suffix` | 后缀（punycode ASCII 形式） |
-| `registrarName` / `registrarId` | 该后缀最低价注册商 |
-| `registration` / `renewal` / `transfer` | 首年注册 / 续费 / 转入价（USD，字符串小数，`null` = 未知） |
+| `registrarName / registrarId` | 该后缀最低价注册商 |
+| `registration / renewal / transfer` | 首年注册 / 续费 / 转入价（USD，字符串小数，`null` = 未知） |
 | `total` | 多年持有总成本（与站点默认年限一致） |
 | `originalCurrency` | 注册商标价的原币种 |
 | `validUntil` | 报价有效期 |
