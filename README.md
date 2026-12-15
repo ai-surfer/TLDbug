@@ -4,17 +4,13 @@
 
 Weekly JSON snapshots of domain registration pricing data from [tldbug.com](https://tldbug.com?utm_source=github), free for developers to use.
 
-> 🐛 **Limited-time deal · Nameslink**
->
-> **[Bug price: .xyz first year $0.01](https://www.nameslink.com/en/promotion/freedomain?utm_source=github)** ~~$0.87~~ — Free account + Linkraft AI preview · 1,000 per day
->
-> **[Bug price: .com first year $2.99](https://www.nameslink.com/en/promotion/freedomain?utm_source=github)** ~~$11.65~~ — Share the event publicly · post link verified by NamesLink
->
-> **[Claim now ↗](https://www.nameslink.com/en/promotion/freedomain?utm_source=github)**
+[![NamesLink · Limited-time deal: Bug price: .xyz first year $0.01 ($0.87) — Free account + Linkraft AI preview · 1,000 per day; Bug price: .com first year $2.99 ($11.65) — Share the event publicly · post link verified by NamesLink](assets/nameslink-bug-price-brutalist.png)](https://www.nameslink.com/en/promotion/freedomain?utm_source=github)
+
+**[Claim now ↗](https://www.nameslink.com/en/promotion/freedomain?utm_source=github)**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![Updated weekly](https://img.shields.io/badge/updated-weekly_Tue_14:00_UTC%2B8-brightgreen)
 
-- **Last updated:** 2026-12-15 17:26 +08:00 / 2026-12-15T09:26:18.756Z
+- **Last updated:** 2026-12-15 17:35 +08:00 / 2026-12-15T09:35:58.132Z
 - **Data release:** `78` (generation 71, published 2026-12-14 12:43:46.586)
 - **Coverage:** 3,381 TLDs · 110 registrars · 22 promotions
 - **Prices in:** USD

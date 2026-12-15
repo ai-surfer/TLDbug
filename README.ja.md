@@ -4,17 +4,16 @@
 
 [tldbug.com](https://tldbug.com?utm_source=github) のドメイン登録価格データを毎週 JSON スナップショットとして公開。開発者が自由に利用できます。
 
-> 🐛 **期間限定 · Nameslink**
->
-> **[バグ価格：.xyz 1年目 $0.01](https://www.nameslink.com/ja/promotion/freedomain?utm_source=github)** ~~$0.87~~ — 無料アカウント + Linkraft AI でプレビュー生成 · 1日1,000件
->
-> **[バグ価格：.com 1年目 $2.99](https://www.nameslink.com/ja/promotion/freedomain?utm_source=github)** ~~$11.65~~ — イベントを公開シェア · リンクは NamesLink が審査
->
-> **[今すぐ入手 ↗](https://www.nameslink.com/ja/promotion/freedomain?utm_source=github)**
+[![NamesLink · 期間限定: バグ価格：.xyz 1年目 $0.01 ($0.87) — 無料アカウント + Linkraft AI でプレビュー生成 · 1日1,000件; バグ価格：.com 1年目 $2.99 ($11.65) — イベントを公開シェア · リンクは NamesLink が審査](assets/nameslink-bug-price-brutalist.png)](https://www.nameslink.com/ja/promotion/freedomain?utm_source=github)
+
+- **バグ価格：.xyz 1年目 $0.01** ~~$0.87~~ — 無料アカウント + Linkraft AI でプレビュー生成 · 1日1,000件
+- **バグ価格：.com 1年目 $2.99** ~~$11.65~~ — イベントを公開シェア · リンクは NamesLink が審査
+
+**[今すぐ入手 ↗](https://www.nameslink.com/ja/promotion/freedomain?utm_source=github)**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![毎週更新](https://img.shields.io/badge/更新-毎週火曜_14:00_UTC%2B8-brightgreen)
 
-- **最終更新：** 2026-12-15 17:26 +08:00 / 2026-12-15T09:26:18.756Z
+- **最終更新：** 2026-12-15 17:35 +08:00 / 2026-12-15T09:35:58.132Z
 - **データバージョン：** `78`（世代 71、公開 2026-12-14 12:43:46.586）
 - **カバー範囲：** 3,381 個のサフィックス · 110 社のレジストラ · 22 件のプロモーション
 - **表示通貨：** USD

@@ -4,17 +4,16 @@
 
 Instantáneas JSON semanales de precios de registro de dominios de [tldbug.com](https://tldbug.com?utm_source=github), de uso libre para desarrolladores.
 
-> 🐛 **Oferta por tiempo limitado · Nameslink**
->
-> **[Precio bug: .xyz 1.º año $0.01](https://www.nameslink.com/es/promotion/freedomain?utm_source=github)** ~~$0.87~~ — Cuenta gratis + vista previa con Linkraft AI · 1.000 al día
->
-> **[Precio bug: .com 1.º año $2.99](https://www.nameslink.com/es/promotion/freedomain?utm_source=github)** ~~$11.65~~ — Comparte la promoción en público · NamesLink verifica el enlace
->
-> **[Conseguir ahora ↗](https://www.nameslink.com/es/promotion/freedomain?utm_source=github)**
+[![NamesLink · Oferta por tiempo limitado: Precio bug: .xyz 1.º año $0.01 ($0.87) — Cuenta gratis + vista previa con Linkraft AI · 1.000 al día; Precio bug: .com 1.º año $2.99 ($11.65) — Comparte la promoción en público · NamesLink verifica el enlace](assets/nameslink-bug-price-brutalist.png)](https://www.nameslink.com/es/promotion/freedomain?utm_source=github)
+
+- **Precio bug: .xyz 1.º año $0.01** ~~$0.87~~ — Cuenta gratis + vista previa con Linkraft AI · 1.000 al día
+- **Precio bug: .com 1.º año $2.99** ~~$11.65~~ — Comparte la promoción en público · NamesLink verifica el enlace
+
+**[Conseguir ahora ↗](https://www.nameslink.com/es/promotion/freedomain?utm_source=github)**
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![Actualización semanal](https://img.shields.io/badge/actualiza-los_martes_14:00_UTC%2B8-brightgreen)
 
-- **Última actualización:** 2026-12-15 17:26 +08:00 / 2026-12-15T09:26:18.756Z
+- **Última actualización:** 2026-12-15 17:35 +08:00 / 2026-12-15T09:35:58.132Z
 - **Versión de datos:** `78` (generación 71, publicada el 2026-12-14 12:43:46.586)
 - **Cobertura:** 3,381 sufijos · 110 registradores · 22 promociones
 - **Moneda:** USD
