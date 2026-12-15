@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T08:42:40.273Z",
+  "generatedAtBeijing": "2026-12-15 16:42 +08:00",
+  "releaseId": "78",
+  "generation": "71",
+  "engineVersion": "1",
+  "publishedAt": "2026-12-14 12:43:46.586",
+  "currency": "USD",
+  "fxAsOf": "2026-12-15T07:16:13.734Z",
+  "source": "https://tldbug.com",
+  "license": "CC BY 4.0",
+  "files": [
+    {
+      "path": "data/tlds.json",
+      "rows": 3381,
+      "bytes": 1102737,
+      "sha256": "b0b5f8371c97aec945d45c73d98e94cb3d024005c0aac15a8f06d33974baa5ae"
+    },
+    {
+      "path": "data/registrars.json",
+      "rows": 110,
+      "bytes": 61811,
+      "sha256": "9c73afe7d79d4aac77d52dd87f44befd8f110001fc08f3fb1de8b128348bb2fd"
+    },
+    {
+      "path": "data/prices.json",
+      "rows": 2840,
+      "bytes": 2657568,
+      "sha256": "fbd3136990f4661908c15c57e3d077e3a8c0157e3d39777b782618794817385d"
+    },
+    {
+      "path": "data/prices-full.json",
+      "rows": 41382,
+      "bytes": 9772035,
+      "sha256": "587f563cf35c3d341a51275d96b54eb5f5ff1036570ef600acf74aee6fdfaedc"
+    },
+    {
+      "path": "data/promos.json",
+      "rows": 22,
+      "bytes": 27858,
+      "sha256": "6e298a9a59ff456418e8af4cf6e35af34ae96501587dd253ebe9175aa5e20f2b"
+    }
+  ]
+}
