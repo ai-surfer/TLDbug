@@ -6,7 +6,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) [![更新频率](https://img.shields.io/badge/更新-每周二_14:00_北京时间-brightgreen)](#更新时间)
 
-- **最后更新：** 2026-12-15 16:58 +08:00 / 2026-12-15T08:58:52.068Z
+- **最后更新：** 2026-12-15 17:01 +08:00 / 2026-12-15T09:01:13.694Z
 - **数据版本：** `78`（generation 71，发布于 2026-12-14 12:43:46.586）
 - **覆盖：** 3,381 个后缀 · 110 家注册商 · 22 个促销
 - **计价币种：** USD
