@@ -6,10 +6,10 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) [![更新频率](https://img.shields.io/badge/更新-每周二_14:00_北京时间-brightgreen)](#更新时间)
 
-- **最后更新：** 2026-12-15 16:52 +08:00 / 2026-12-15T08:52:29.438Z
+- **最后更新：** 2026-12-15 16:58 +08:00 / 2026-12-15T08:58:52.068Z
 - **数据版本：** `78`（generation 71，发布于 2026-12-14 12:43:46.586）
 - **覆盖：** 3,381 个后缀 · 110 家注册商 · 22 个促销
-- **计价币种：** USD（由注册商原币换算，汇率时间 2026-12-15T07:16:13.734Z）
+- **计价币种：** USD
 - **许可：** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，使用时署名 **tldbug.com**
 
 ## 🔥 推荐优惠码
@@ -39,9 +39,9 @@
 
 | 文件 | 行数 | 大小 |
 | --- | --- | --- |
-| [data/tlds.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/tlds.json) | 3,381 | 1077 KB |
-| [data/registrars.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/registrars.json) | 110 | 60 KB |
-| [data/prices.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/prices.json) | 2,840 | 2595 KB |
+| [data/tlds.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/tlds.json) | 3,381 | 1018 KB |
+| [data/registrars.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/registrars.json) | 110 | 58 KB |
+| [data/prices.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/prices.json) | 2,840 | 2545 KB |
 | [data/prices-full.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/prices-full.json) | 41,382 | 9543 KB |
 | [data/promos.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/promos.json) | 22 | 27 KB |
 

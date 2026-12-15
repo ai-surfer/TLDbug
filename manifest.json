@@ -1,45 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T08:52:29.438Z",
-  "generatedAtBeijing": "2026-12-15 16:52 +08:00",
+  "generatedAt": "2026-12-15T08:58:52.068Z",
+  "generatedAtBeijing": "2026-12-15 16:58 +08:00",
   "releaseId": "78",
   "generation": "71",
   "engineVersion": "1",
   "publishedAt": "2026-12-14 12:43:46.586",
   "currency": "USD",
-  "fxAsOf": "2026-12-15T07:16:13.734Z",
   "source": "https://tldbug.com",
   "license": "CC BY 4.0",
   "files": [
     {
       "path": "data/tlds.json",
       "rows": 3381,
-      "bytes": 1102737,
-      "sha256": "2ca219f675f3e93907d026c252722b467d8c8098d4bbfd8eff469d55144c758c"
+      "bytes": 1042564,
+      "sha256": "fc880be9810e29eb71b007a857ef650f988fa840fc62d05c9100105c5546b3d8"
     },
     {
       "path": "data/registrars.json",
       "rows": 110,
-      "bytes": 61811,
-      "sha256": "dbbbdff3b7b305ddf182e01c38d643ebd5a0cb5e424062af11adececcf0082a1"
+      "bytes": 59709,
+      "sha256": "5d1f74e1350f1735218d03e1d9465a8fc4aee111368c26e648b0de1ab1601950"
     },
     {
       "path": "data/prices.json",
       "rows": 2840,
-      "bytes": 2657568,
-      "sha256": "b3b5140e0d919bba1e1a658f19980e6be42cf1ccb0a6c65dcebc919757bd0873"
+      "bytes": 2605959,
+      "sha256": "1287ee0471dc671587dcff974bcb10323018aadcd805302c9718aa0067914b10"
     },
     {
       "path": "data/prices-full.json",
       "rows": 41382,
       "bytes": 9772035,
-      "sha256": "a803f5ded666f1a70aa7465c6558a5200ad4bfde0a2398704d6fe5916bfcb469"
+      "sha256": "3c140387f467a48f775ce32e920b922e238ca2a30fdbc1fb8a3ea6d9e5c49c12"
     },
     {
       "path": "data/promos.json",
       "rows": 22,
-      "bytes": 27858,
-      "sha256": "3aed3bac12826ddc1bce9689e67c971d091f9698c817aa8aadc25b40352abcde"
+      "bytes": 27391,
+      "sha256": "bbe0ec99e2f0fad4e76da30eeaa314259c0a37b44596b69fa8ba38d2c275c576"
     }
   ]
 }

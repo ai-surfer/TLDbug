@@ -6,10 +6,10 @@ Weekly JSON snapshots of domain registration pricing data from [tldbug.com](http
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) [![Updated weekly](https://img.shields.io/badge/updated-weekly_Tue_14:00_UTC%2B8-brightgreen)](#update-schedule)
 
-- **Last updated:** 2026-12-15 16:52 +08:00 / 2026-12-15T08:52:29.438Z
+- **Last updated:** 2026-12-15 16:58 +08:00 / 2026-12-15T08:58:52.068Z
 - **Data release:** `78` (generation 71, published 2026-12-14 12:43:46.586)
 - **Coverage:** 3,381 TLDs · 110 registrars · 22 promotions
-- **Prices in:** USD (converted from registrar-listed currencies, FX as of 2026-12-15T07:16:13.734Z)
+- **Prices in:** USD
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — attribute **tldbug.com**
 
 ## 🔥 Recommended promo codes
@@ -39,9 +39,9 @@ Sorted by discount; the top 3 are this week's picks.
 
 | File | Rows | Size |
 | --- | --- | --- |
-| [data/tlds.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/tlds.json) | 3,381 | 1077 KB |
-| [data/registrars.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/registrars.json) | 110 | 60 KB |
-| [data/prices.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/prices.json) | 2,840 | 2595 KB |
+| [data/tlds.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/tlds.json) | 3,381 | 1018 KB |
+| [data/registrars.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/registrars.json) | 110 | 58 KB |
+| [data/prices.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/prices.json) | 2,840 | 2545 KB |
 | [data/prices-full.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/prices-full.json) | 41,382 | 9543 KB |
 | [data/promos.json](https://raw.githubusercontent.com/ai-surfer/TLDbug/main/data/promos.json) | 22 | 27 KB |
 
