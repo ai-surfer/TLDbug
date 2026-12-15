@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T08:49:52.908Z",
-  "generatedAtBeijing": "2026-12-15 16:49 +08:00",
+  "generatedAt": "2026-12-15T08:52:29.438Z",
+  "generatedAtBeijing": "2026-12-15 16:52 +08:00",
   "releaseId": "78",
   "generation": "71",
   "engineVersion": "1",
@@ -15,31 +15,31 @@
       "path": "data/tlds.json",
       "rows": 3381,
       "bytes": 1102737,
-      "sha256": "3abe064d3a4c8de488e3cad153a5c7d21fc430ecfb5bd2bee679da1186f49832"
+      "sha256": "2ca219f675f3e93907d026c252722b467d8c8098d4bbfd8eff469d55144c758c"
     },
     {
       "path": "data/registrars.json",
       "rows": 110,
       "bytes": 61811,
-      "sha256": "38788fec52b7f9e0057b947bae34cd811efc59d3a41ce3b71f7e8917a5463676"
+      "sha256": "dbbbdff3b7b305ddf182e01c38d643ebd5a0cb5e424062af11adececcf0082a1"
     },
     {
       "path": "data/prices.json",
       "rows": 2840,
       "bytes": 2657568,
-      "sha256": "60008232edf28c5acc310f06e324b4cf72cff2bb9fda5e215f29791986419406"
+      "sha256": "b3b5140e0d919bba1e1a658f19980e6be42cf1ccb0a6c65dcebc919757bd0873"
     },
     {
       "path": "data/prices-full.json",
       "rows": 41382,
       "bytes": 9772035,
-      "sha256": "83a2061222d6c3975bbc02f96d7885ade1824249c4505ece4eec1b51b36aef0f"
+      "sha256": "a803f5ded666f1a70aa7465c6558a5200ad4bfde0a2398704d6fe5916bfcb469"
     },
     {
       "path": "data/promos.json",
       "rows": 22,
       "bytes": 27858,
-      "sha256": "47337b2448c13107c0d3998e9960591003fdccfc7094121e8f4c39009bf03e8a"
+      "sha256": "3aed3bac12826ddc1bce9689e67c971d091f9698c817aa8aadc25b40352abcde"
     }
   ]
 }
