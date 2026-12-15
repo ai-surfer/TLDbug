@@ -1,31 +1,39 @@
 # TLDbug Open Data
 
-Weekly JSON snapshots of domain registration pricing data from [tldbug.com](https://tldbug.com).
+**English** · [简体中文](README.zh-CN.md)
 
-- **Last updated:** 2026-12-15 16:42 +08:00 / 2026-12-15T08:42:40.273Z
+Weekly JSON snapshots of domain registration pricing data from [tldbug.com](https://tldbug.com), free for developers to use.
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) [![Updated weekly](https://img.shields.io/badge/updated-weekly_Tue_14:00_UTC%2B8-brightgreen)](#update-schedule)
+
+- **Last updated:** 2026-12-15 16:49 +08:00 / 2026-12-15T08:49:52.908Z
 - **Data release:** `78` (generation 71, published 2026-12-14 12:43:46.586)
 - **Coverage:** 3,381 TLDs · 110 registrars · 22 promotions
 - **Prices in:** USD (converted from registrar-listed currencies, FX as of 2026-12-15T07:16:13.734Z)
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — attribute **tldbug.com**
 
-## This week's promotions
+## 🔥 Recommended promo codes
 
-| Registrar | Promotion | Example suffix | First-year | Original | Ends |
-| --- | --- | --- | --- | --- | --- |
-| Spaceship | Spaceship 优惠码 COM67 | `com` | 3.8 USD | 9.68 USD | 2026-12-31T23:59:59.000Z |
-| Wix | Wix 优惠码 DOM50 | `com` | 3.95 USD | 7.9 USD | 2027-01-01T23:59:59.000Z |
-| Namecheap | Namecheap 优惠码 NEWCOM648 | `com` | 6.48 USD | 12.28 USD | 2026-12-31T23:59:59.000Z |
-| Namecheap | Namecheap 优惠码 NEWCOM679 | `com` | 6.79 USD | 12.28 USD | — |
-| Nameslink | Nameslink 优惠码 NL529（.com 首年 $3.82） | `com` | 3.82 USD | 11.65 USD | 2026-12-31T23:59:59.000Z |
-| Spaceship | Spaceship 优惠码 SPSCOMTR | `com` | 3.94 USD | 9.68 USD | 2026-12-31T23:59:59.000Z |
-| Hostinger | Hostinger 优惠码 TLDLIST15 | `com` | 8.69 USD | 10.19 USD | 2026-12-31T23:59:59.000Z |
-| Namecheap | Namecheap 优惠码 99SPECIAL | `top` | 0.99 USD | 6.18 USD | — |
-| Spaceship | Spaceship 优惠码 SPSR86 | `top` | 1.18 USD | 1.6 USD | 2026-12-31T23:59:59.000Z |
-| Namecheap | Namecheap 优惠码 NCTLDLIST | `net` | 11.98 USD | 12.68 USD | — |
+| Pick | Code | Registrar | Promotion | Suffix | First-year | List price | Off | Ends |
+| :---: | --- | --- | --- | --- | --- | --- | --- | --- |
+| ⭐ | `99SPECIAL` | Namecheap | Namecheap 优惠码 99SPECIAL | `top` | USD 0.99 | ~~USD 6.18~~ | −84% | — |
+| ⭐ | `NL529` | Nameslink | Nameslink 优惠码 NL529（.com 首年 $3.82） | `com` | USD 3.82 | ~~USD 11.65~~ | −67% | 2026-12-31 |
+| ⭐ | `COM67` | Spaceship | Spaceship 优惠码 COM67 | `com` | USD 3.8 | ~~USD 9.68~~ | −61% | 2026-12-31 |
+|  | `SPSCOMTR` | Spaceship | Spaceship 优惠码 SPSCOMTR | `com` | USD 3.94 | ~~USD 9.68~~ | −59% | 2026-12-31 |
+|  | `UK36` | Spaceship | Spaceship 优惠码 UK36 | `co.uk` | USD 2.24 | ~~USD 5.42~~ | −59% | 2026-12-31 |
+|  | `XYZ52` | Spaceship | Spaceship 优惠码 XYZ52 | `xyz` | USD 0.86 | ~~USD 2.06~~ | −58% | 2026-12-31 |
+|  | `NET19` | Spaceship | Spaceship 优惠码 NET19 | `net` | USD 4.98 | ~~USD 11.4~~ | −56% | 2026-12-31 |
+|  | `IO85` | Spaceship | Spaceship 优惠码 IO85 | `io` | USD 14.98 | ~~USD 31.98~~ | −53% | 2026-12-31 |
+|  | `DOM50` | Wix | Wix 优惠码 DOM50 | `com` | USD 3.95 | ~~USD 7.9~~ | −50% | 2027-01-01 |
+|  | `SPST25` | Spaceship | Spaceship 优惠码 SPST25 | `net` | USD 5.94 | ~~USD 11.4~~ | −48% | 2026-12-31 |
+|  | `NEWCOM648` | Namecheap | Namecheap 优惠码 NEWCOM648 | `com` | USD 6.48 | ~~USD 12.28~~ | −47% | 2026-12-31 |
+|  | `NEWCOM679` | Namecheap | Namecheap 优惠码 NEWCOM679 | `com` | USD 6.79 | ~~USD 12.28~~ | −45% | — |
+
+Sorted by discount; the top 3 are this week's picks.
 
 ## Weekly changes
 
-Initial publication of the dataset.
+- No changes since last week.
 
 ## Data files
 
@@ -76,4 +84,4 @@ Every **Tuesday 14:00 (UTC+8)**. Files are regenerated from the currently publis
 
 Data is collected and verified by [tldbug.com](https://tldbug.com) from registrar price lists and ICANN sources. Prices change frequently — always confirm at the registrar before buying.
 
-This dataset is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Full legal text: <https://creativecommons.org/licenses/by/4.0/legalcode>.
+This dataset is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (full legal text in [LICENSE](LICENSE)).
