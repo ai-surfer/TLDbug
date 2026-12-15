@@ -4,9 +4,17 @@
 
 Instantâneos JSON semanais de preços de registro de domínios de [tldbug.com](https://tldbug.com?utm_source=github), de uso livre para desenvolvedores.
 
+> 🐛 **Oferta por tempo limitado · Nameslink**
+>
+> **[Preço bug: .xyz 1.º ano $0.01](https://www.nameslink.com/pt/promotion/freedomain?utm_source=github)** ~~$0.87~~ — Conta grátis + pré-visualização com Linkraft AI · 1.000 por dia
+>
+> **[Preço bug: .com 1.º ano $2.99](https://www.nameslink.com/pt/promotion/freedomain?utm_source=github)** ~~$11.65~~ — Compartilhe a promoção em público · link verificado pela NamesLink
+>
+> **[Garantir agora ↗](https://www.nameslink.com/pt/promotion/freedomain?utm_source=github)**
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![Atualização semanal](https://img.shields.io/badge/atualiza-terças_14:00_UTC%2B8-brightgreen)
 
-- **Última atualização:** 2026-12-15 17:17 +08:00 / 2026-12-15T09:17:46.022Z
+- **Última atualização:** 2026-12-15 17:26 +08:00 / 2026-12-15T09:26:18.756Z
 - **Versão dos dados:** `78` (geração 71, publicada em 2026-12-14 12:43:46.586)
 - **Cobertura:** 3,381 sufixos · 110 registradores · 22 promoções
 - **Moeda:** USD

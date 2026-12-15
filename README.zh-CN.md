@@ -4,9 +4,17 @@
 
 [tldbug.com](https://tldbug.com?utm_source=github) 每周更新的域名注册价格 JSON 数据快照，供开发者自由使用。
 
+> 🐛 **限时活动 · Nameslink**
+>
+> **[bug 价：.xyz 首年 $0.01](https://www.nameslink.com/zh/promotion/freedomain?utm_source=github)** ~~$0.87~~ — 免费账号 + Linkraft AI 生成预览 · 每日限量 1,000 个
+>
+> **[bug 价：.com 首年 $2.99](https://www.nameslink.com/zh/promotion/freedomain?utm_source=github)** ~~$11.65~~ — 公开分享活动 · 链接由 NamesLink 审核
+>
+> **[去抢 ↗](https://www.nameslink.com/zh/promotion/freedomain?utm_source=github)**
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![更新频率](https://img.shields.io/badge/更新-每周二_14:00_北京时间-brightgreen)
 
-- **最后更新：** 2026-12-15 17:17 +08:00 / 2026-12-15T09:17:46.022Z
+- **最后更新：** 2026-12-15 17:26 +08:00 / 2026-12-15T09:26:18.756Z
 - **数据版本：** `78`（generation 71，发布于 2026-12-14 12:43:46.586）
 - **覆盖：** 3,381 个后缀 · 110 家注册商 · 22 个促销
 - **计价币种：** USD
