@@ -2,17 +2,28 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt.md) · **日本語** · [Deutsch](README.de.md)
 
-[tldbug.com](https://tldbug.com) のドメイン登録価格データを毎週 JSON スナップショットとして公開。開発者が自由に利用できます。
+[tldbug.com](https://tldbug.com?utm_source=github) のドメイン登録価格データを毎週 JSON スナップショットとして公開。開発者が自由に利用できます。
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![毎週更新](https://img.shields.io/badge/更新-毎週火曜_14:00_UTC%2B8-brightgreen)
 
-- **最終更新：** 2026-12-15 17:11 +08:00 / 2026-12-15T09:11:09.342Z
+- **最終更新：** 2026-12-15 17:17 +08:00 / 2026-12-15T09:17:46.022Z
 - **データバージョン：** `78`（世代 71、公開 2026-12-14 12:43:46.586）
 - **カバー範囲：** 3,381 個のサフィックス · 110 社のレジストラ · 22 件のプロモーション
 - **表示通貨：** USD
 - **ライセンス:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — クレジット表記 **tldbug.com**
 
 ## 🔥 おすすめプロモコード
+
+> ⏰ **期間限定プロモーション**
+>
+> **[Spaceship プロモコード COM67](https://tldbug.com/ja/promos?search=COM67&utm_source=github)** · `com` · 初年度 USD 3.8 (~~USD 9.68~~) · 終了 2026-12-31
+> **[Namecheap プロモコード NEWCOM648](https://tldbug.com/ja/promos?search=NEWCOM648&utm_source=github)** · `com` · 初年度 USD 6.48 (~~USD 12.28~~) · 終了 2026-12-31
+> **[Nameslink プロモコード NL529 (.com 初年度 $3.82)](https://tldbug.com/ja/promos?search=NL529&utm_source=github)** · `com` · 初年度 USD 3.82 (~~USD 11.65~~) · 終了 2026-12-31
+> **[Spaceship プロモコード SPSCOMTR](https://tldbug.com/ja/promos?search=SPSCOMTR&utm_source=github)** · `com` · 初年度 USD 3.94 (~~USD 9.68~~) · 終了 2026-12-31
+> **[Hostinger プロモコード TLDLIST15](https://tldbug.com/ja/promos?search=TLDLIST15&utm_source=github)** · `com` · 初年度 USD 8.69 (~~USD 10.19~~) · 終了 2026-12-31
+> **[Spaceship プロモコード SPSR86](https://tldbug.com/ja/promos?search=SPSR86&utm_source=github)** · `top` · 初年度 USD 1.18 (~~USD 1.6~~) · 終了 2026-12-31
+>
+> クリックすると tldbug.com の詳細ページへ移動します。
 
 | おすすめ | コード | レジストラ | プロモーション | サフィックス | 初年度 | 通常価格 | 割引 | 終了 |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -82,6 +93,6 @@ print(promos[0]['title'])
 
 ## 出典とライセンス
 
-データは [tldbug.com](https://tldbug.com) がレジストラの価格表および ICANN の公式情報から収集・検証しています。価格は頻繁に変わるため、購入前に必ずレジストラのページで確認してください。
+データは [tldbug.com](https://tldbug.com?utm_source=github) がレジストラの価格表および ICANN の公式情報から収集・検証しています。価格は頻繁に変わるため、購入前に必ずレジストラのページで確認してください。
 
 本データセットは [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) の下で配布されます（全文は [LICENSE](LICENSE)）。

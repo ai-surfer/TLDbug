@@ -2,17 +2,28 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt.md) · [日本語](README.ja.md) · **Deutsch**
 
-Wöchentliche JSON-Snapshots der Domain-Registrierungspreise von [tldbug.com](https://tldbug.com), frei für Entwickler nutzbar.
+Wöchentliche JSON-Snapshots der Domain-Registrierungspreise von [tldbug.com](https://tldbug.com?utm_source=github), frei für Entwickler nutzbar.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/) ![Wöchentlich aktualisiert](https://img.shields.io/badge/Update-dienstags_14:00_UTC%2B8-brightgreen)
 
-- **Zuletzt aktualisiert:** 2026-12-15 17:11 +08:00 / 2026-12-15T09:11:09.342Z
+- **Zuletzt aktualisiert:** 2026-12-15 17:17 +08:00 / 2026-12-15T09:17:46.022Z
 - **Datenversion:** `78` (Generation 71, veröffentlicht 2026-12-14 12:43:46.586)
 - **Abdeckung:** 3,381 TLDs · 110 Registrare · 22 Aktionen
 - **Preise in:** USD
 - **Lizenz:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — Namensnennung **tldbug.com**
 
 ## 🔥 Empfohlene Promo-Codes
+
+> ⏰ **Zeitlich begrenzte Aktionen**
+>
+> **[Spaceship Promo-Code COM67](https://tldbug.com/de/promos?search=COM67&utm_source=github)** · `com` · erstes Jahr USD 3.8 (~~USD 9.68~~) · Endet 2026-12-31
+> **[Namecheap Promo-Code NEWCOM648](https://tldbug.com/de/promos?search=NEWCOM648&utm_source=github)** · `com` · erstes Jahr USD 6.48 (~~USD 12.28~~) · Endet 2026-12-31
+> **[Nameslink Promo-Code NL529 (.com erstes Jahr $3.82)](https://tldbug.com/de/promos?search=NL529&utm_source=github)** · `com` · erstes Jahr USD 3.82 (~~USD 11.65~~) · Endet 2026-12-31
+> **[Spaceship Promo-Code SPSCOMTR](https://tldbug.com/de/promos?search=SPSCOMTR&utm_source=github)** · `com` · erstes Jahr USD 3.94 (~~USD 9.68~~) · Endet 2026-12-31
+> **[Hostinger Promo-Code TLDLIST15](https://tldbug.com/de/promos?search=TLDLIST15&utm_source=github)** · `com` · erstes Jahr USD 8.69 (~~USD 10.19~~) · Endet 2026-12-31
+> **[Spaceship Promo-Code SPSR86](https://tldbug.com/de/promos?search=SPSR86&utm_source=github)** · `top` · erstes Jahr USD 1.18 (~~USD 1.6~~) · Endet 2026-12-31
+>
+> Klicken Sie auf ein Angebot, um die Details auf tldbug.com anzusehen.
 
 | Auswahl | Code | Registrar | Aktion | Suffix | Erstes Jahr | Listenpreis | Rabatt | Ende |
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -82,6 +93,6 @@ Jeden **Dienstag 14:00 (UTC+8)**. Die Dateien werden aus der jeweils veröffentl
 
 ## Quelle & Lizenz
 
-Die Daten werden von [tldbug.com](https://tldbug.com) anhand der Preislisten der Registrare und offizieller ICANN-Quellen erhoben und geprüft. Preise ändern sich häufig — bitte vor dem Kauf immer beim Registrar bestätigen.
+Die Daten werden von [tldbug.com](https://tldbug.com?utm_source=github) anhand der Preislisten der Registrare und offizieller ICANN-Quellen erhoben und geprüft. Preise ändern sich häufig — bitte vor dem Kauf immer beim Registrar bestätigen.
 
 Dieses Dataset steht unter [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (vollständiger Lizenztext in [LICENSE](LICENSE)).
